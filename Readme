@@ -1,0 +1,19 @@
+# CineScope
+
+## Description
+A simple fullstack movie app built with React and Node.js.  
+- Movie list with search and ratings  
+- Movie detail page with full info  
+- Responsive design for mobile and desktop  
+- Gradient cards with hover animation  
+
+## How to run
+1. Backend: `node server/index.js`  
+2. Frontend: `npm start`  
+3. Visit `http://localhost:3000`
+
+## Future Improvements
+- Pagination for movies list  
+- Sort movies by rating or release date  
+- Add movie poster images  
+- Add user authentication for favorite movies
